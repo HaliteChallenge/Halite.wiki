@@ -17,7 +17,7 @@
      * The gameID is printed out by `checkTaskCompletion.py` above.
 1. Backup database.
      * Taking a full snapshot of the server wouldn't hurt.
-1. Reset all workers to get a fresh docker running.
+1. Reset all workers to get a fresh docker running (build renegade worker).
 1. Reset player mu, sigma and games played.
      * See [PR #397](https://github.com/HaliteChallenge/Halite/pull/397)
      * `cd Halite/admin`  
